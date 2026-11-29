@@ -24,4 +24,4 @@ icantly outperforms prior methods on cardiac and abdominal cross-modality benchm
 
 
 ## 讨论记录
-无监督域适应。
+无监督域适应
